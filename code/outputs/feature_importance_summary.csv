@@ -1,0 +1,584 @@
+dataset,fold,feature,importance
+Ames,holdout,Gr Liv Area,0.0968558905274961
+Ames,holdout,TotRms AbvGrd,0.002492324430237494
+Ames,holdout,Full Bath,0.005011205117775408
+Ames,holdout,Garage Cars,0.047779828151390195
+Ames,holdout,Lot Area,0.028891734245092674
+Ames,holdout,Overall Qual,0.5220222965938666
+Ames,holdout,Overall Cond,0.024774337880524494
+Ames,holdout,Total Bsmt SF,0.06286672149257724
+Ames,holdout,Property_Age,0.054731523133083985
+Ames,holdout,Area_per_Room,0.025957338882778163
+Ames,holdout,Lot_to_Living,0.009168803513825714
+Ames,holdout,Bath_per_Room,0.004417645188205998
+Ames,holdout,Neighborhood_enc_enc,0.11503035084314554
+Ames,1,Gr Liv Area,0.11135295032910872
+Ames,1,TotRms AbvGrd,0.0021774490539247975
+Ames,1,Full Bath,0.0024202461903770896
+Ames,1,Garage Cars,0.04584547073845524
+Ames,1,Lot Area,0.029783495388703875
+Ames,1,Overall Qual,0.4942137703573567
+Ames,1,Overall Cond,0.02692322796283704
+Ames,1,Total Bsmt SF,0.07500151555665818
+Ames,1,Property_Age,0.04381703528094471
+Ames,1,Area_per_Room,0.0256109153657366
+Ames,1,Lot_to_Living,0.009412431975398384
+Ames,1,Bath_per_Room,0.004547213733317055
+Ames,1,Neighborhood_enc_enc,0.12889427806718157
+Ames,2,Gr Liv Area,0.1115426778932369
+Ames,2,TotRms AbvGrd,0.0027190508622914515
+Ames,2,Full Bath,0.0035097415211830484
+Ames,2,Garage Cars,0.05224573848115509
+Ames,2,Lot Area,0.028911890728181806
+Ames,2,Overall Qual,0.48015817246143405
+Ames,2,Overall Cond,0.02632283471380412
+Ames,2,Total Bsmt SF,0.06728211918221588
+Ames,2,Property_Age,0.0411061097950737
+Ames,2,Area_per_Room,0.031597984176591896
+Ames,2,Lot_to_Living,0.009975508588223202
+Ames,2,Bath_per_Room,0.0035764950828515037
+Ames,2,Neighborhood_enc_enc,0.14105167651375752
+Ames,3,Gr Liv Area,0.105503184146461
+Ames,3,TotRms AbvGrd,0.0028208130334999044
+Ames,3,Full Bath,0.0054205512858397815
+Ames,3,Garage Cars,0.0589896379077837
+Ames,3,Lot Area,0.027354446421276407
+Ames,3,Overall Qual,0.49576198276773964
+Ames,3,Overall Cond,0.02693968768308352
+Ames,3,Total Bsmt SF,0.06860812025143181
+Ames,3,Property_Age,0.04663351183036202
+Ames,3,Area_per_Room,0.02697142211393121
+Ames,3,Lot_to_Living,0.009283428517632768
+Ames,3,Bath_per_Room,0.0038300736047636387
+Ames,3,Neighborhood_enc_enc,0.1218831404361947
+Ames,4,Gr Liv Area,0.10473827881427371
+Ames,4,TotRms AbvGrd,0.003015223846366666
+Ames,4,Full Bath,0.002848066006017563
+Ames,4,Garage Cars,0.04868709385775238
+Ames,4,Lot Area,0.030816649294420302
+Ames,4,Overall Qual,0.4727843763094265
+Ames,4,Overall Cond,0.025787682643233528
+Ames,4,Total Bsmt SF,0.06596197159695157
+Ames,4,Property_Age,0.047738807941268224
+Ames,4,Area_per_Room,0.031199596540911027
+Ames,4,Lot_to_Living,0.010046579849863986
+Ames,4,Bath_per_Room,0.0033645260077742453
+Ames,4,Neighborhood_enc_enc,0.15301114729174042
+Ames,5,Gr Liv Area,0.11648534444230464
+Ames,5,TotRms AbvGrd,0.002329223680090125
+Ames,5,Full Bath,0.002020998165626905
+Ames,5,Garage Cars,0.05938195130181322
+Ames,5,Lot Area,0.029225519015363962
+Ames,5,Overall Qual,0.46401921474829355
+Ames,5,Overall Cond,0.026879176075150266
+Ames,5,Total Bsmt SF,0.07440506020516827
+Ames,5,Property_Age,0.04374070015100766
+Ames,5,Area_per_Room,0.027993073140741922
+Ames,5,Lot_to_Living,0.009088834606905509
+Ames,5,Bath_per_Room,0.0033282277847480244
+Ames,5,Neighborhood_enc_enc,0.141102676682786
+Ames,6,Gr Liv Area,0.11175095557742729
+Ames,6,TotRms AbvGrd,0.0028798840353776054
+Ames,6,Full Bath,0.0013485013255384562
+Ames,6,Garage Cars,0.054468079202793035
+Ames,6,Lot Area,0.032910811822571565
+Ames,6,Overall Qual,0.4592511510685951
+Ames,6,Overall Cond,0.025029782176398802
+Ames,6,Total Bsmt SF,0.0658705045816349
+Ames,6,Property_Age,0.05328951401813345
+Ames,6,Area_per_Room,0.03216282894485269
+Ames,6,Lot_to_Living,0.010537268074034144
+Ames,6,Bath_per_Room,0.0044068341761327534
+Ames,6,Neighborhood_enc_enc,0.14609388499650994
+Ames,7,Gr Liv Area,0.11461861578654522
+Ames,7,TotRms AbvGrd,0.0034203791332430753
+Ames,7,Full Bath,0.001979952194880013
+Ames,7,Garage Cars,0.06094209616752647
+Ames,7,Lot Area,0.029902548829325748
+Ames,7,Overall Qual,0.44913769303191725
+Ames,7,Overall Cond,0.025713329498009044
+Ames,7,Total Bsmt SF,0.07159811508850912
+Ames,7,Property_Age,0.05078400565749541
+Ames,7,Area_per_Room,0.02852536441428741
+Ames,7,Lot_to_Living,0.010010377588903092
+Ames,7,Bath_per_Room,0.0039830468483327205
+Ames,7,Neighborhood_enc_enc,0.14938447576102562
+Ames,8,Gr Liv Area,0.10762406767757633
+Ames,8,TotRms AbvGrd,0.003595115188126927
+Ames,8,Full Bath,0.002552875236085026
+Ames,8,Garage Cars,0.05279764718766452
+Ames,8,Lot Area,0.03209821970581257
+Ames,8,Overall Qual,0.47097511721771373
+Ames,8,Overall Cond,0.027604821724037137
+Ames,8,Total Bsmt SF,0.06487672149736821
+Ames,8,Property_Age,0.04744981314504872
+Ames,8,Area_per_Room,0.03462974485463877
+Ames,8,Lot_to_Living,0.009986354147258764
+Ames,8,Bath_per_Room,0.004545332482864546
+Ames,8,Neighborhood_enc_enc,0.14126416993580473
+Ames,9,Gr Liv Area,0.110432081463737
+Ames,9,TotRms AbvGrd,0.002880787488305056
+Ames,9,Full Bath,0.001893959614349056
+Ames,9,Garage Cars,0.05304521406566233
+Ames,9,Lot Area,0.029993408601742825
+Ames,9,Overall Qual,0.48168164590511187
+Ames,9,Overall Cond,0.028228715975025454
+Ames,9,Total Bsmt SF,0.06505380058952714
+Ames,9,Property_Age,0.05105466641779036
+Ames,9,Area_per_Room,0.027463904642701303
+Ames,9,Lot_to_Living,0.009944396743751254
+Ames,9,Bath_per_Room,0.0043634481861452015
+Ames,9,Neighborhood_enc_enc,0.13396397030615104
+Ames,10,Gr Liv Area,0.11147190812750127
+Ames,10,TotRms AbvGrd,0.0032203932535157615
+Ames,10,Full Bath,0.002634756374855111
+Ames,10,Garage Cars,0.04798100113377671
+Ames,10,Lot Area,0.03265389640838348
+Ames,10,Overall Qual,0.47735280619841697
+Ames,10,Overall Cond,0.026509102290029472
+Ames,10,Total Bsmt SF,0.06945355482627572
+Ames,10,Property_Age,0.046721409705913285
+Ames,10,Area_per_Room,0.03363568749360857
+Ames,10,Lot_to_Living,0.00981710642289426
+Ames,10,Bath_per_Room,0.003066331881696628
+Ames,10,Neighborhood_enc_enc,0.13548204588313273
+King County,holdout,bedrooms,0.0006324963182089508
+King County,holdout,bathrooms,0.002691405022014177
+King County,holdout,sqft_living,0.24012783582539599
+King County,holdout,sqft_lot,0.01168201724555683
+King County,holdout,floors,0.0003961847219231865
+King County,holdout,waterfront,0.00457151208029735
+King County,holdout,view,0.016255772190541078
+King County,holdout,condition,0.0045651817004971704
+King County,holdout,grade,0.1127624973723302
+King County,holdout,sqft_above,0.0130153490382856
+King County,holdout,sqft_basement,0.0017794256197408303
+King County,holdout,sqft_living15,0.01693494867902988
+King County,holdout,sqft_lot15,0.005558218344508468
+King County,holdout,Property_Age,0.007942779932740063
+King County,holdout,CBD_km,0.05831607998961506
+King County,holdout,Bath_per_Room,0.003144677732009409
+King County,holdout,Area_per_Room,0.01566714786969412
+King County,holdout,Lot_to_Living,0.005030518275688847
+King County,holdout,Renov_Age,0.0061611614002208236
+King County,holdout,zipcode_enc,0.4727647906417019
+King County,1,bedrooms,0.00045302183707638457
+King County,1,bathrooms,0.0018435473728751963
+King County,1,sqft_living,0.2413124740376623
+King County,1,sqft_lot,0.010576041399210036
+King County,1,floors,0.00033779505841884734
+King County,1,waterfront,0.004916143606499383
+King County,1,view,0.015982220138975926
+King County,1,condition,0.004901646842115252
+King County,1,grade,0.11742445003059712
+King County,1,sqft_above,0.01161106500937225
+King County,1,sqft_basement,0.0015967308363190108
+King County,1,sqft_living15,0.017741708856318816
+King County,1,sqft_lot15,0.004811588229808152
+King County,1,Property_Age,0.007760867171004535
+King County,1,CBD_km,0.057288548417538776
+King County,1,Bath_per_Room,0.0026820705179365027
+King County,1,Area_per_Room,0.007715523188586937
+King County,1,Lot_to_Living,0.004194568854712996
+King County,1,Renov_Age,0.005821135298333849
+King County,1,zipcode_enc,0.4810288532966378
+King County,2,bedrooms,0.0005315609642420342
+King County,2,bathrooms,0.002194328314715919
+King County,2,sqft_living,0.24076029953403358
+King County,2,sqft_lot,0.01189709468204666
+King County,2,floors,0.00040675393802797267
+King County,2,waterfront,0.004637460724919772
+King County,2,view,0.017712088488496307
+King County,2,condition,0.0047160131445851995
+King County,2,grade,0.11633167248675473
+King County,2,sqft_above,0.012414885558228107
+King County,2,sqft_basement,0.0014504914161856891
+King County,2,sqft_living15,0.01827255694868706
+King County,2,sqft_lot15,0.004050560846620693
+King County,2,Property_Age,0.0064468206409823555
+King County,2,CBD_km,0.0577897753145177
+King County,2,Bath_per_Room,0.0025432788334990193
+King County,2,Area_per_Room,0.0096137344937409
+King County,2,Lot_to_Living,0.00468570611931854
+King County,2,Renov_Age,0.005671504149227182
+King County,2,zipcode_enc,0.4778734134011707
+King County,3,bedrooms,0.0004773466186281115
+King County,3,bathrooms,0.002430832486633996
+King County,3,sqft_living,0.2316288722940536
+King County,3,sqft_lot,0.012357844111722116
+King County,3,floors,0.0004544975227884559
+King County,3,waterfront,0.005521347849013774
+King County,3,view,0.016943701270679283
+King County,3,condition,0.004813280820486696
+King County,3,grade,0.1256885305621076
+King County,3,sqft_above,0.011061713228143309
+King County,3,sqft_basement,0.0013969187363827129
+King County,3,sqft_living15,0.01655326154784664
+King County,3,sqft_lot15,0.003882340022809925
+King County,3,Property_Age,0.0067402078862140325
+King County,3,CBD_km,0.05762971826126254
+King County,3,Bath_per_Room,0.0028326072941835074
+King County,3,Area_per_Room,0.00996494267799724
+King County,3,Lot_to_Living,0.004081711968430953
+King County,3,Renov_Age,0.0058340024725407075
+King County,3,zipcode_enc,0.47970632236807476
+King County,4,bedrooms,0.0006818698670292224
+King County,4,bathrooms,0.0021363769589049755
+King County,4,sqft_living,0.24602857102912531
+King County,4,sqft_lot,0.012104180390971218
+King County,4,floors,0.00042137434009482347
+King County,4,waterfront,0.004868243700470763
+King County,4,view,0.01656988262672849
+King County,4,condition,0.004605008958397604
+King County,4,grade,0.11251359782844012
+King County,4,sqft_above,0.011647138891697849
+King County,4,sqft_basement,0.001472190154871434
+King County,4,sqft_living15,0.015191058978761917
+King County,4,sqft_lot15,0.003945002169493674
+King County,4,Property_Age,0.00729862312180931
+King County,4,CBD_km,0.0572441905863127
+King County,4,Bath_per_Room,0.0025877941874755035
+King County,4,Area_per_Room,0.007246940537278321
+King County,4,Lot_to_Living,0.004186966324343222
+King County,4,Renov_Age,0.005627347722193359
+King County,4,zipcode_enc,0.4836236416256002
+King County,5,bedrooms,0.0005567988736336939
+King County,5,bathrooms,0.0018801161569994547
+King County,5,sqft_living,0.2517588831717926
+King County,5,sqft_lot,0.011616378569313423
+King County,5,floors,0.0004025006814691383
+King County,5,waterfront,0.005518739182313636
+King County,5,view,0.016530065538366653
+King County,5,condition,0.004979319702674342
+King County,5,grade,0.1093521108782645
+King County,5,sqft_above,0.010116186847834123
+King County,5,sqft_basement,0.0014289217197448073
+King County,5,sqft_living15,0.01612470157295268
+King County,5,sqft_lot15,0.004587823238436837
+King County,5,Property_Age,0.006945017838768724
+King County,5,CBD_km,0.0569255198790416
+King County,5,Bath_per_Room,0.002536498235438459
+King County,5,Area_per_Room,0.00743683088050679
+King County,5,Lot_to_Living,0.00440349435913982
+King County,5,Renov_Age,0.00563135075512722
+King County,5,zipcode_enc,0.4812687419181815
+King County,6,bedrooms,0.0006657388303150291
+King County,6,bathrooms,0.0019407510473290724
+King County,6,sqft_living,0.249129333310921
+King County,6,sqft_lot,0.011474450701193765
+King County,6,floors,0.0003531001055654853
+King County,6,waterfront,0.005464636560038615
+King County,6,view,0.016187601825644795
+King County,6,condition,0.005507749052102195
+King County,6,grade,0.1064582011047152
+King County,6,sqft_above,0.012854924072089192
+King County,6,sqft_basement,0.0016498683591773583
+King County,6,sqft_living15,0.01781418556017252
+King County,6,sqft_lot15,0.004519644007430532
+King County,6,Property_Age,0.0061606917046721265
+King County,6,CBD_km,0.05908596388426691
+King County,6,Bath_per_Room,0.002780815044394286
+King County,6,Area_per_Room,0.008326310615735683
+King County,6,Lot_to_Living,0.0036943428501632603
+King County,6,Renov_Age,0.005924625957090961
+King County,6,zipcode_enc,0.48000706540698196
+King County,7,bedrooms,0.0005398784915765991
+King County,7,bathrooms,0.0019799473009997643
+King County,7,sqft_living,0.24515093383504452
+King County,7,sqft_lot,0.012003926316668224
+King County,7,floors,0.0003603644967864404
+King County,7,waterfront,0.005361180238744307
+King County,7,view,0.01722717818192263
+King County,7,condition,0.004789212805277939
+King County,7,grade,0.1116872770421357
+King County,7,sqft_above,0.01103034662545526
+King County,7,sqft_basement,0.0015857135099809473
+King County,7,sqft_living15,0.01798534959982078
+King County,7,sqft_lot15,0.00424676718152842
+King County,7,Property_Age,0.006573999117446916
+King County,7,CBD_km,0.058123734590363484
+King County,7,Bath_per_Room,0.002637290704197902
+King County,7,Area_per_Room,0.008221752743898966
+King County,7,Lot_to_Living,0.004074730869119369
+King County,7,Renov_Age,0.005660174715279829
+King County,7,zipcode_enc,0.48076024163375203
+King County,8,bedrooms,0.00039894278822050997
+King County,8,bathrooms,0.0021767603490871696
+King County,8,sqft_living,0.23600950379080338
+King County,8,sqft_lot,0.012304051611158141
+King County,8,floors,0.0003811968875186354
+King County,8,waterfront,0.005713855133143655
+King County,8,view,0.017365949199054532
+King County,8,condition,0.004906643369597112
+King County,8,grade,0.11440118805293015
+King County,8,sqft_above,0.011844688247925696
+King County,8,sqft_basement,0.0013946021979317446
+King County,8,sqft_living15,0.018009862031404974
+King County,8,sqft_lot15,0.004487716171947541
+King County,8,Property_Age,0.006515834191051203
+King County,8,CBD_km,0.05827079074692799
+King County,8,Bath_per_Room,0.002486060022973398
+King County,8,Area_per_Room,0.0071015429817033356
+King County,8,Lot_to_Living,0.004447468307166357
+King County,8,Renov_Age,0.006017055430284877
+King County,8,zipcode_enc,0.48576628848916964
+King County,9,bedrooms,0.0004068222042822964
+King County,9,bathrooms,0.001807748197663911
+King County,9,sqft_living,0.2378606273654974
+King County,9,sqft_lot,0.011501746844024028
+King County,9,floors,0.0005222856154010246
+King County,9,waterfront,0.005011425431021098
+King County,9,view,0.017315697258201625
+King County,9,condition,0.0051177815440530796
+King County,9,grade,0.11942977688588613
+King County,9,sqft_above,0.01191883990038851
+King County,9,sqft_basement,0.0015663051911707648
+King County,9,sqft_living15,0.016454955525043596
+King County,9,sqft_lot15,0.004446998374376941
+King County,9,Property_Age,0.007384793737772792
+King County,9,CBD_km,0.055391195178427395
+King County,9,Bath_per_Room,0.002828761765284536
+King County,9,Area_per_Room,0.006839630713398076
+King County,9,Lot_to_Living,0.004546325153048319
+King County,9,Renov_Age,0.005863835825205794
+King County,9,zipcode_enc,0.4837844472898526
+King County,10,bedrooms,0.0005431175176637843
+King County,10,bathrooms,0.0018361923325087134
+King County,10,sqft_living,0.2517872934576529
+King County,10,sqft_lot,0.011296875601623641
+King County,10,floors,0.0005663835194867569
+King County,10,waterfront,0.004753271172926217
+King County,10,view,0.017204751959752962
+King County,10,condition,0.0049107040076096665
+King County,10,grade,0.1077684263447302
+King County,10,sqft_above,0.011120118825339633
+King County,10,sqft_basement,0.0016790103825539816
+King County,10,sqft_living15,0.016245538192196565
+King County,10,sqft_lot15,0.004183846997897513
+King County,10,Property_Age,0.007022808427523257
+King County,10,CBD_km,0.05891221843603886
+King County,10,Bath_per_Room,0.00285701348670444
+King County,10,Area_per_Room,0.006505243567545516
+King County,10,Lot_to_Living,0.004163479117955528
+King County,10,Renov_Age,0.005656026440151119
+King County,10,zipcode_enc,0.4809876802121386
+Melbourne,holdout,Rooms,0.12723588569847102
+Melbourne,holdout,Type,0.22119830597431256
+Melbourne,holdout,Method,0.004718424227877327
+Melbourne,holdout,Distance,0.04252575869610279
+Melbourne,holdout,Postcode,0.024341727296590652
+Melbourne,holdout,Bedroom2,0.003952083006975399
+Melbourne,holdout,Bathroom,0.022116400115774024
+Melbourne,holdout,Car,0.006452064539771784
+Melbourne,holdout,Landsize,0.025983290520314815
+Melbourne,holdout,BuildingArea,0.01621265945717898
+Melbourne,holdout,YearBuilt,0.013318288648362327
+Melbourne,holdout,Regionname,0.00241193725233319
+Melbourne,holdout,Propertycount,0.004097532157328811
+Melbourne,holdout,Property_Age,0.02360802286910822
+Melbourne,holdout,CBD_km,0.028297216021735856
+Melbourne,holdout,Bath_per_Room,0.004126096108265603
+Melbourne,holdout,Area_per_Room,0.010302743458896485
+Melbourne,holdout,Land_to_Build,0.0050815208834962345
+Melbourne,holdout,Suburb_enc,0.3901453796117634
+Melbourne,holdout,CouncilArea_enc,0.02387466345534037
+Melbourne,1,Rooms,0.12246548769208415
+Melbourne,1,Type,0.2357837778080976
+Melbourne,1,Method,0.004420536632097603
+Melbourne,1,Distance,0.042255791347512485
+Melbourne,1,Postcode,0.02116391763600736
+Melbourne,1,Bedroom2,0.005233360290109815
+Melbourne,1,Bathroom,0.02316426806399596
+Melbourne,1,Car,0.007564990690257725
+Melbourne,1,Landsize,0.026193026947145193
+Melbourne,1,BuildingArea,0.017294843923671213
+Melbourne,1,YearBuilt,0.010874205833618936
+Melbourne,1,Regionname,0.002848097790442545
+Melbourne,1,Propertycount,0.00489623619382947
+Melbourne,1,Property_Age,0.025297797431525285
+Melbourne,1,CBD_km,0.02819570995598861
+Melbourne,1,Bath_per_Room,0.0037157244525931935
+Melbourne,1,Area_per_Room,0.007161640235377612
+Melbourne,1,Land_to_Build,0.003491194836500876
+Melbourne,1,Suburb_enc,0.3853958027992644
+Melbourne,1,CouncilArea_enc,0.022583589439880078
+Melbourne,2,Rooms,0.12090580722913703
+Melbourne,2,Type,0.23325131867637336
+Melbourne,2,Method,0.00431322277773684
+Melbourne,2,Distance,0.040718147270675575
+Melbourne,2,Postcode,0.020669603883969895
+Melbourne,2,Bedroom2,0.003957095469423238
+Melbourne,2,Bathroom,0.024800583027276325
+Melbourne,2,Car,0.006843754680985198
+Melbourne,2,Landsize,0.026796689042551343
+Melbourne,2,BuildingArea,0.01650819813640477
+Melbourne,2,YearBuilt,0.011247011792115912
+Melbourne,2,Regionname,0.0030115075550251635
+Melbourne,2,Propertycount,0.004611384006440955
+Melbourne,2,Property_Age,0.0253978973365857
+Melbourne,2,CBD_km,0.029273742325553142
+Melbourne,2,Bath_per_Room,0.003616957360329721
+Melbourne,2,Area_per_Room,0.008477975945179846
+Melbourne,2,Land_to_Build,0.0050270252877877685
+Melbourne,2,Suburb_enc,0.38622723158503725
+Melbourne,2,CouncilArea_enc,0.02434484661141103
+Melbourne,3,Rooms,0.11784973267603918
+Melbourne,3,Type,0.23376456977806034
+Melbourne,3,Method,0.004737692831999428
+Melbourne,3,Distance,0.04127249142719072
+Melbourne,3,Postcode,0.020738216508353242
+Melbourne,3,Bedroom2,0.005327748447073093
+Melbourne,3,Bathroom,0.02565655507403515
+Melbourne,3,Car,0.006843819421007355
+Melbourne,3,Landsize,0.026177023628315164
+Melbourne,3,BuildingArea,0.015025801098831885
+Melbourne,3,YearBuilt,0.012195231221524482
+Melbourne,3,Regionname,0.0026489076062705245
+Melbourne,3,Propertycount,0.004596627310818844
+Melbourne,3,Property_Age,0.02817345371326558
+Melbourne,3,CBD_km,0.029688601930932892
+Melbourne,3,Bath_per_Room,0.0032652162184310645
+Melbourne,3,Area_per_Room,0.010281265976788564
+Melbourne,3,Land_to_Build,0.004672348867573391
+Melbourne,3,Suburb_enc,0.3823164415981925
+Melbourne,3,CouncilArea_enc,0.024768254665296613
+Melbourne,4,Rooms,0.11965342872454915
+Melbourne,4,Type,0.23306993229312276
+Melbourne,4,Method,0.004190246856063818
+Melbourne,4,Distance,0.043168157583230095
+Melbourne,4,Postcode,0.01996402111770836
+Melbourne,4,Bedroom2,0.006838607591702523
+Melbourne,4,Bathroom,0.0229605357556906
+Melbourne,4,Car,0.0070221985079460284
+Melbourne,4,Landsize,0.02724190555332416
+Melbourne,4,BuildingArea,0.01673347456225715
+Melbourne,4,YearBuilt,0.0131584813448622
+Melbourne,4,Regionname,0.0033721763174225754
+Melbourne,4,Propertycount,0.004997754381585061
+Melbourne,4,Property_Age,0.028038274168819405
+Melbourne,4,CBD_km,0.024288008286006663
+Melbourne,4,Bath_per_Room,0.002865803248408241
+Melbourne,4,Area_per_Room,0.009390228954227
+Melbourne,4,Land_to_Build,0.004944665807483082
+Melbourne,4,Suburb_enc,0.3815563551574152
+Melbourne,4,CouncilArea_enc,0.026545743788175792
+Melbourne,5,Rooms,0.11269266489998137
+Melbourne,5,Type,0.24867737630125022
+Melbourne,5,Method,0.004411460154526552
+Melbourne,5,Distance,0.04467954362044951
+Melbourne,5,Postcode,0.02244661228815238
+Melbourne,5,Bedroom2,0.005854999695119045
+Melbourne,5,Bathroom,0.023308572422048666
+Melbourne,5,Car,0.0079774408526423
+Melbourne,5,Landsize,0.025388648827042056
+Melbourne,5,BuildingArea,0.017464567030278697
+Melbourne,5,YearBuilt,0.01330447993592423
+Melbourne,5,Regionname,0.0022856967392030684
+Melbourne,5,Propertycount,0.003644853391461417
+Melbourne,5,Property_Age,0.016905787864622927
+Melbourne,5,CBD_km,0.02976636543773486
+Melbourne,5,Bath_per_Room,0.0030887370962929305
+Melbourne,5,Area_per_Room,0.008668210264406308
+Melbourne,5,Land_to_Build,0.0041101390199210905
+Melbourne,5,Suburb_enc,0.3854015832012538
+Melbourne,5,CouncilArea_enc,0.01992226095768842
+Melbourne,6,Rooms,0.12136265498745082
+Melbourne,6,Type,0.2380779605258967
+Melbourne,6,Method,0.0045459094682345665
+Melbourne,6,Distance,0.043388615746015956
+Melbourne,6,Postcode,0.020313226831058004
+Melbourne,6,Bedroom2,0.004895901720600424
+Melbourne,6,Bathroom,0.02334951580006113
+Melbourne,6,Car,0.006720100696259914
+Melbourne,6,Landsize,0.026109152507230872
+Melbourne,6,BuildingArea,0.014282691281498403
+Melbourne,6,YearBuilt,0.015822171215081508
+Melbourne,6,Regionname,0.003111550452444119
+Melbourne,6,Propertycount,0.004940411921528226
+Melbourne,6,Property_Age,0.0175095119690116
+Melbourne,6,CBD_km,0.025070063991594376
+Melbourne,6,Bath_per_Room,0.0033780104059615615
+Melbourne,6,Area_per_Room,0.009892757050162562
+Melbourne,6,Land_to_Build,0.003933686232801623
+Melbourne,6,Suburb_enc,0.38825495782056507
+Melbourne,6,CouncilArea_enc,0.025041149376542535
+Melbourne,7,Rooms,0.1276472482865495
+Melbourne,7,Type,0.23544687989635954
+Melbourne,7,Method,0.004722049845592027
+Melbourne,7,Distance,0.04128427977244397
+Melbourne,7,Postcode,0.022237864241913364
+Melbourne,7,Bedroom2,0.003631340933375256
+Melbourne,7,Bathroom,0.02325664130473667
+Melbourne,7,Car,0.006503448794568965
+Melbourne,7,Landsize,0.02568607364928127
+Melbourne,7,BuildingArea,0.01404901231754832
+Melbourne,7,YearBuilt,0.014801892215518014
+Melbourne,7,Regionname,0.0027833555528282137
+Melbourne,7,Propertycount,0.0053121523413091195
+Melbourne,7,Property_Age,0.015770097145715634
+Melbourne,7,CBD_km,0.030328682030624745
+Melbourne,7,Bath_per_Room,0.0035780825363580324
+Melbourne,7,Area_per_Room,0.011010908416803813
+Melbourne,7,Land_to_Build,0.004572547712994262
+Melbourne,7,Suburb_enc,0.3845714190421881
+Melbourne,7,CouncilArea_enc,0.022806023963291275
+Melbourne,8,Rooms,0.11772512148317145
+Melbourne,8,Type,0.23975916196968056
+Melbourne,8,Method,0.004911679088696794
+Melbourne,8,Distance,0.04036800653369716
+Melbourne,8,Postcode,0.021852328979908926
+Melbourne,8,Bedroom2,0.003137785814399179
+Melbourne,8,Bathroom,0.02248269340630026
+Melbourne,8,Car,0.008125517914195907
+Melbourne,8,Landsize,0.0266802339055846
+Melbourne,8,BuildingArea,0.01874043908354713
+Melbourne,8,YearBuilt,0.016916745569599833
+Melbourne,8,Regionname,0.003355478436591131
+Melbourne,8,Propertycount,0.004741065089766067
+Melbourne,8,Property_Age,0.019574969520609803
+Melbourne,8,CBD_km,0.028319717863950964
+Melbourne,8,Bath_per_Room,0.003272121209140009
+Melbourne,8,Area_per_Room,0.007527874732837126
+Melbourne,8,Land_to_Build,0.004330197754639126
+Melbourne,8,Suburb_enc,0.38390059986366426
+Melbourne,8,CouncilArea_enc,0.02427826178001975
+Melbourne,9,Rooms,0.12183337074837548
+Melbourne,9,Type,0.2333320856287316
+Melbourne,9,Method,0.004468779979170185
+Melbourne,9,Distance,0.04195929257300841
+Melbourne,9,Postcode,0.02126166710569937
+Melbourne,9,Bedroom2,0.0036617592953087294
+Melbourne,9,Bathroom,0.025039406995008503
+Melbourne,9,Car,0.007176219909007235
+Melbourne,9,Landsize,0.026351310479293216
+Melbourne,9,BuildingArea,0.016160933311398194
+Melbourne,9,YearBuilt,0.023374048889010474
+Melbourne,9,Regionname,0.002961976794631963
+Melbourne,9,Propertycount,0.003987484725398913
+Melbourne,9,Property_Age,0.01568291082256954
+Melbourne,9,CBD_km,0.026910338277684086
+Melbourne,9,Bath_per_Room,0.0033412377079364503
+Melbourne,9,Area_per_Room,0.008817778763963047
+Melbourne,9,Land_to_Build,0.004365676869329059
+Melbourne,9,Suburb_enc,0.3863560404003176
+Melbourne,9,CouncilArea_enc,0.022957680724157995
+Melbourne,10,Rooms,0.12290961366922236
+Melbourne,10,Type,0.2326210540873403
+Melbourne,10,Method,0.004515551539721126
+Melbourne,10,Distance,0.04105070404168462
+Melbourne,10,Postcode,0.02203737011227654
+Melbourne,10,Bedroom2,0.002884329460397651
+Melbourne,10,Bathroom,0.024588766977786662
+Melbourne,10,Car,0.007654371198290755
+Melbourne,10,Landsize,0.02614836798697921
+Melbourne,10,BuildingArea,0.014851275862796333
+Melbourne,10,YearBuilt,0.010099000903671817
+Melbourne,10,Regionname,0.003555013761533773
+Melbourne,10,Propertycount,0.004668534926203899
+Melbourne,10,Property_Age,0.026237432847905855
+Melbourne,10,CBD_km,0.02824647224079948
+Melbourne,10,Bath_per_Room,0.003717763907745279
+Melbourne,10,Area_per_Room,0.009529099516685933
+Melbourne,10,Land_to_Build,0.004196976425113946
+Melbourne,10,Suburb_enc,0.38853133739990725
+Melbourne,10,CouncilArea_enc,0.02195696313393723

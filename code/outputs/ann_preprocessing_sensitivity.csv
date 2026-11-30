@@ -1,0 +1,5 @@
+dataset,encoded_feature,n_seeds_run,n_converged,mean_abs_encoding_shift,p95_abs_encoding_shift,mean_abs_pred_shift,p95_abs_pred_shift,r2_original,r2_counterfactual,delta_r2_counterfactual
+Melbourne,Suburb_enc,5,5,0.021558,0.06007,0.009388,0.029942,0.800621,0.803922,0.003301
+Melbourne,CouncilArea_enc,5,5,0.00925,0.01938,0.002266,0.008655,0.800621,0.800701,7.9e-05
+Ames,Neighborhood_enc_enc,5,2,0.015865,0.040636,0.003409,0.010841,0.80522,0.80651,0.001291
+King County,zipcode_enc,5,5,0.01319,0.034015,0.006804,0.019397,0.87246,0.873645,0.001185

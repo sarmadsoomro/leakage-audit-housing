@@ -1,0 +1,4 @@
+Stage,Rule,Rows_removed,Rows_remaining
+S0,Raw file (kc_house_data.csv),,21613
+S1,Drop rows with missing target,0.0,21613
+S2,"Drop price outside 1st-99th percentile ([153,500, 1,964,400] retained)",434.0,21179

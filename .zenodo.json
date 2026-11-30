@@ -1,0 +1,13 @@
+{
+  "title": "Preprocessing-leakage magnitude in housing-price regression: analysis code and outputs",
+  "upload_type": "software",
+  "description": "Code, stored outputs and cross-validation fold assignments that reproduce the results of the paper 'A Reusable Leakage-Audit Protocol for Tabular Regression: Measuring Preprocessing-Leakage Magnitude Across Three Housing Markets'. No raw data are included; the README gives the download sources and SHA-256 checksums.",
+  "creators": [
+    {"name": "Hakim, Mahrukh"},
+    {"name": "Soomro, Sarmad", "orcid": "0000-0001-6677-1332"}
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {"relation": "requires", "identifier": "10.5281/zenodo.24667022", "scheme": "doi", "resource_type": "software"}
+  ]
+}

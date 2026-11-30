@@ -1,0 +1,54 @@
+Dataset,Feature,Target_encoded,Dtype,Missing_n,N
+Melbourne,Suburb,True,str,0,26711
+Melbourne,Rooms,False,int64,0,26711
+Melbourne,Type,False,int64,0,26711
+Melbourne,Method,False,int64,0,26711
+Melbourne,Distance,False,float64,1,26711
+Melbourne,Postcode,False,float64,1,26711
+Melbourne,Bedroom2,False,float64,6303,26711
+Melbourne,Bathroom,False,float64,6308,26711
+Melbourne,Car,False,float64,6682,26711
+Melbourne,Landsize,False,float64,9082,26711
+Melbourne,BuildingArea,False,float64,16275,26711
+Melbourne,YearBuilt,False,float64,14885,26711
+Melbourne,CouncilArea,True,str,3,26711
+Melbourne,Regionname,False,int64,0,26711
+Melbourne,Propertycount,False,float64,3,26711
+Melbourne,Property_Age,False,float64,14885,26711
+Melbourne,CBD_km,False,float64,6121,26711
+Melbourne,Bath_per_Room,False,float64,6308,26711
+Melbourne,Area_per_Room,False,float64,16275,26711
+Melbourne,Land_to_Build,False,float64,17526,26711
+Ames,Gr Liv Area,False,int64,0,2868
+Ames,TotRms AbvGrd,False,int64,0,2868
+Ames,Full Bath,False,int64,0,2868
+Ames,Garage Cars,False,float64,0,2868
+Ames,Lot Area,False,int64,0,2868
+Ames,Overall Qual,False,int64,0,2868
+Ames,Overall Cond,False,int64,0,2868
+Ames,Total Bsmt SF,False,float64,0,2868
+Ames,Property_Age,False,int64,0,2868
+Ames,Area_per_Room,False,float64,0,2868
+Ames,Lot_to_Living,False,float64,0,2868
+Ames,Bath_per_Room,False,float64,0,2868
+Ames,Neighborhood_enc,True,int64,0,2868
+King County,bedrooms,False,int64,0,21179
+King County,bathrooms,False,float64,0,21179
+King County,sqft_living,False,int64,0,21179
+King County,sqft_lot,False,int64,0,21179
+King County,floors,False,float64,0,21179
+King County,waterfront,False,int64,0,21179
+King County,view,False,int64,0,21179
+King County,condition,False,int64,0,21179
+King County,grade,False,int64,0,21179
+King County,sqft_above,False,int64,0,21179
+King County,sqft_basement,False,int64,0,21179
+King County,zipcode,True,str,0,21179
+King County,sqft_living15,False,int64,0,21179
+King County,sqft_lot15,False,int64,0,21179
+King County,Property_Age,False,int64,0,21179
+King County,CBD_km,False,float64,0,21179
+King County,Bath_per_Room,False,float64,0,21179
+King County,Area_per_Room,False,float64,0,21179
+King County,Lot_to_Living,False,float64,0,21179
+King County,Renov_Age,False,int64,0,21179

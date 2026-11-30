@@ -1,0 +1,11 @@
+{
+  "python": "3.11.9",
+  "numpy": "2.2.6",
+  "pandas": "2.3.0",
+  "sklearn": "1.7.0",
+  "scipy": "1.16.0",
+  "oof_k": 5,
+  "seed": 42,
+  "n_splits": 10,
+  "fold_atol": 0.006
+}

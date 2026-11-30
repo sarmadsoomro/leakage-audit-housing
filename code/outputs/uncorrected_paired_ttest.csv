@@ -1,0 +1,7 @@
+dataset,model,t,p,dz
+Melbourne,GB,2.5366,0.0319,0.8022
+Melbourne,RF,2.4404,0.0373,0.7717
+Ames,GB,-0.3538,0.7316,-0.1119
+Ames,RF,2.7106,0.024,0.8572
+King County,GB,1.7681,0.1108,0.5591
+King County,RF,-1.0627,0.3156,-0.3361

@@ -1,0 +1,19 @@
+dataset,model,bound,delta,se,p_lower,p_upper,p_tost,is_equivalent
+Melbourne,GB,0.005,0.0008,0.0005,0.0,0.0,0.0,True
+Melbourne,GB,0.01,0.0008,0.0005,0.0,0.0,0.0,True
+Melbourne,GB,0.015,0.0008,0.0005,0.0,0.0,0.0,True
+Melbourne,RF,0.005,0.0012,0.0007,0.0,0.0003,0.0003,True
+Melbourne,RF,0.01,0.0012,0.0007,0.0,0.0,0.0,True
+Melbourne,RF,0.015,0.0012,0.0007,0.0,0.0,0.0,True
+Ames,GB,0.005,-0.0004,0.0014,0.0054,0.0025,0.0054,True
+Ames,GB,0.01,-0.0004,0.0014,0.0,0.0,0.0,True
+Ames,GB,0.015,-0.0004,0.0014,0.0,0.0,0.0,True
+Ames,RF,0.005,0.0004,0.0002,0.0,0.0,0.0,True
+Ames,RF,0.01,0.0004,0.0002,0.0,0.0,0.0,True
+Ames,RF,0.015,0.0004,0.0002,0.0,0.0,0.0,True
+King County,GB,0.005,0.0002,0.0002,0.0,0.0,0.0,True
+King County,GB,0.01,0.0002,0.0002,0.0,0.0,0.0,True
+King County,GB,0.015,0.0002,0.0002,0.0,0.0,0.0,True
+King County,RF,0.005,-0.0001,0.0002,0.0,0.0,0.0,True
+King County,RF,0.01,-0.0001,0.0002,0.0,0.0,0.0,True
+King County,RF,0.015,-0.0001,0.0002,0.0,0.0,0.0,True

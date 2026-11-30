@@ -1,0 +1,5 @@
+Stage,Rule,Rows_removed,Rows_remaining
+S0,Raw file (Melbourne_housing_FULL.csv),,34857
+S1,Drop rows with missing Price,7610.0,27247
+S2,"Drop Price below 1st percentile (< 310,000)",263.0,26984
+S3,"Drop Price above 99th percentile (> 3,400,540)",273.0,26711

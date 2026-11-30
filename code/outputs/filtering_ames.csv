@@ -1,0 +1,5 @@
+Stage,Rule,Rows_removed,Rows_remaining
+S0,Raw file (AmesHousing.csv),,2930
+S1,Drop rows with missing target,0.0,2930
+S2,"Drop price outside 1st-99th percentile ([61,756, 456,666] retained)",60.0,2870
+S3,Drop rows with any missing value among the 13 model features,2.0,2868

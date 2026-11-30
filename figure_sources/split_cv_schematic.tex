@@ -1,0 +1,79 @@
+\documentclass[10pt]{article}
+\usepackage{xcolor,tikz}
+\usepackage[paperwidth=17.5cm,paperheight=9.9cm,margin=0cm]{geometry}
+\pagestyle{empty}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\usetikzlibrary{arrows.meta,positioning,patterns,decorations.pathreplacing}
+\definecolor{TolBlue}{HTML}{4477AA}
+\definecolor{TolYellow}{HTML}{CCBB44}
+\definecolor{TolGreen}{HTML}{228833}
+\definecolor{TolRed}{HTML}{EE6677}
+\tikzset{
+  >={Stealth[length=4pt]},
+  every node/.style={font=\scriptsize,align=center},
+  lf/.style={draw=TolBlue,thick,fill=TolBlue!8,rounded corners=2pt,inner sep=3pt},
+  lk/.style={draw=TolRed!80!black,thick,dashed,fill=TolRed!10,rounded corners=2pt,inner sep=3pt},
+  use/.style={draw=black!60,fill=white,rounded corners=2pt,inner sep=3pt},
+  tr/.style={draw=black!70,fill=TolBlue!25,minimum height=0.7cm,inner sep=1pt},
+  va/.style={draw=black!70,fill=TolYellow!50,minimum height=0.7cm,inner sep=1pt},
+  te/.style={draw=black!70,fill=TolGreen!35,minimum height=0.7cm,inner sep=1pt},
+}
+\begin{document}
+\noindent\begin{tikzpicture}
+%% ---------- Panel (a) holdout, x from 0 to 8 ----------
+\node[font=\small\bfseries,anchor=west] at (0,9.1) {(a) Holdout (60/20/20)};
+\node[lk,text width=7.6cm] (lka) at (4,8.1)
+  {\textbf{Leaky arm:} target encoding, KNN imputation ($k{=}5$) and MinMax scaling are fit on \emph{all rows}, before the split};
+\node[tr,minimum width=3.6cm,anchor=north west] (tra) at (0,6.8) {Train (60\%)};
+\node[va,minimum width=2.2cm,anchor=north west] (vaa) at (3.6,6.8) {Val (20\%)};
+\node[te,minimum width=2.2cm,anchor=north west] (tea) at (5.8,6.8) {Test (20\%)};
+\draw[->,TolRed!80!black,thick,dashed] (lka.south) -- node[right,black]{then split (seed 42)} (4,6.8);
+\node[lf,text width=7.6cm] (lfa) at (4,4.9)
+  {\textbf{Leakage-free arm:} target encoding $\rightarrow$ KNN ($k{=}5$) $\rightarrow$ MinMax, fit on \emph{Train only}; Val and Test are transformed only};
+\draw[->,TolBlue,thick] ([xshift=-1cm]lfa.north) -- ([xshift=-1cm]lfa.north |- tra.south);
+\draw[->,TolBlue,thick,densely dotted] ([xshift=2.2cm]lfa.north) -- ([xshift=2.2cm]lfa.north |- tra.south);
+\draw[->,TolBlue,thick,densely dotted] ([xshift=3.4cm]lfa.north) -- ([xshift=3.4cm]lfa.north |- tra.south);
+\node[use,fill=TolBlue!12,text width=3.35cm] (ua) at (1.8,2.7)
+  {Fit all models; fixed hyperparameters (no search); trees never touch Val};
+\node[use,fill=TolYellow!25,text width=2.0cm] (ub) at (4.7,2.7)
+  {\textbf{ANN only:} early stopping, LR schedule, keep/skip seed};
+\node[use,fill=TolGreen!15,text width=1.95cm] (uc) at (7.0,2.7) {Scoring only};
+\node[anchor=west,font=\scriptsize\itshape] at (0,3.65) {Use of each part};
+%% ---------- Panel (b) 10-fold CV, x from 9.4 to 17.4 ----------
+\begin{scope}[xshift=9.4cm]
+\node[font=\small\bfseries,anchor=west] at (0,9.1) {(b) 10-fold CV over all rows, independent of (a)};
+\node[lk,text width=7.6cm] (lkb) at (4,8.1)
+  {\textbf{Leaky arm:} the same three steps are fit once on \emph{all rows}, before the folds are formed};
+\foreach \i in {1,...,10}{
+  \node[tr,minimum width=0.8cm,anchor=north west] (f\i) at ({(\i-1)*0.8},6.8) {};}
+\node[te,minimum width=0.8cm,anchor=north west] (fh) at (2.4,6.8) {};
+\foreach \i in {1,2,3,5,6,7,8,9,10}{\node at (f\i) {\tiny\i};}
+\node at (fh) {\tiny 4};
+\draw[->,TolRed!80!black,thick,dashed] (lkb.south) -- node[right,black]{then 10 folds (seed 42)} (4,6.8);
+\node[lf,text width=7.6cm] (lfb) at (4,4.9)
+  {\textbf{Leakage-free arm:} in every fold the three steps are refit on that fold's training rows ($\sim$90\%), solid = fit; the held-out fold is only transformed and scored, dotted};
+\draw[TolBlue,thick,decorate,decoration={brace,mirror,amplitude=3pt}] (0,6.05) -- (2.4,6.05);
+\draw[TolBlue,thick,decorate,decoration={brace,mirror,amplitude=3pt}] (3.2,6.05) -- (8.0,6.05);
+\draw[->,TolBlue,thick] (1.2,5.52) -- (1.2,5.8);
+\draw[->,TolBlue,thick] (5.6,5.52) -- (5.6,5.8);
+\draw[->,TolBlue,thick,densely dotted] (2.8,5.52) -- (2.8,6.1);
+\node[anchor=west,font=\scriptsize\itshape] at (0,3.65) {Use of each part};
+\node[use,fill=TolBlue!12,text width=3.35cm] (ub1) at (1.8,2.7)
+  {GB, RF: fit on fold-training rows; no validation data};
+\node[use,fill=TolYellow!25,text width=2.0cm] (ub2) at (4.7,2.7)
+  {\textbf{ANN only:} early stopping and keep/skip seed on 10\% of fold-training rows};
+\node[use,fill=TolGreen!15,text width=1.95cm] (ub3) at (7.0,2.7) {Scoring on held-out fold};
+\end{scope}
+%% legend
+\node[tr,minimum width=0.6cm,anchor=west] at (0,0.7) {};
+\node[anchor=west] at (0.7,0.7) {train / fold-training};
+\node[va,minimum width=0.6cm,anchor=west] at (4,0.7) {};
+\node[anchor=west] at (4.7,0.7) {validation};
+\node[te,minimum width=0.6cm,anchor=west] at (7,0.7) {};
+\node[anchor=west] at (7.7,0.7) {test / held-out fold};
+\node[lf,minimum width=0.6cm,anchor=west] at (11,0.7) {};
+\node[anchor=west] at (11.7,0.7) {leakage-free fit};
+\node[lk,minimum width=0.6cm,anchor=west] at (14.3,0.7) {};
+\node[anchor=west] at (15,0.7) {leaky fit};
+\end{tikzpicture}
+\end{document}

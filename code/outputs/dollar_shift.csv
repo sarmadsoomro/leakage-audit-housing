@@ -1,0 +1,4 @@
+dataset,median_price,sd_log_price,gb_r2,gb_delta,shift,iaao_10pct
+Melbourne,870000,0.482,0.8375,0.00081,423,87000
+Ames,160000,0.369,0.863,-0.00035,-28,16000
+King County,450000,0.484,0.8883,0.00022,73,45000

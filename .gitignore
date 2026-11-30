@@ -1,0 +1,18 @@
+# Raw data are not redistributed
+data/*.csv
+# Python and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+# Virtual environments
+.venv/
+venv/
+# Run logs, resume caches and stop markers written by the training scripts
+*.log
+code/outputs/*_units/
+code/outputs/*_units_k*/
+code/outputs/*_STOP.txt
+code/outputs/category_sparsity_preds.npz
+# LaTeX build files
+figure_sources/*.aux
+figure_sources/*.log

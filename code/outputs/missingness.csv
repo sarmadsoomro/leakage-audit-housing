@@ -1,0 +1,14 @@
+dataset,n_raw,n_loaded,feature,missing_pct
+Melbourne,34857,26711,Land_to_Build,65.6
+Melbourne,34857,26711,BuildingArea,60.9
+Melbourne,34857,26711,Area_per_Room,60.9
+Melbourne,34857,26711,YearBuilt,55.7
+Melbourne,34857,26711,Property_Age,55.7
+Melbourne,34857,26711,Landsize,34.0
+Melbourne,34857,26711,Car,25.0
+Melbourne,34857,26711,Bedroom2,23.6
+Melbourne,34857,26711,Bathroom,23.6
+Melbourne,34857,26711,Bath_per_Room,23.6
+Melbourne,34857,26711,CBD_km,22.9
+Ames,2930,2868,(none),0.0
+King County,21613,21179,(none),0.0
